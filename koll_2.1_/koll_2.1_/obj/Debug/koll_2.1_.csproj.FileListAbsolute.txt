@@ -1,0 +1,7 @@
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\bin\Debug\koll_2.1_.exe.config
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\bin\Debug\koll_2.1_.exe
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\bin\Debug\koll_2.1_.pdb
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\obj\Debug\koll_2.1_.csproj.AssemblyReference.cache
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\obj\Debug\koll_2.1_.csproj.CoreCompileInputs.cache
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\obj\Debug\koll_2.1_.exe
+D:\ПМ2025\Давид\koll_2.1_\koll_2.1_\obj\Debug\koll_2.1_.pdb
